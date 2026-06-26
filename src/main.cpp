@@ -66,6 +66,13 @@ static void runPointToPoint(const Graph& g) {
     if (std::abs(dj.cost - as.cost) > 1.0) {
         std::cout << "  WARNING: costs differ — check heuristic admissibility\n";
     }
+
+    // Print path node IDs so the user can pipe them into visualize.py
+    std::cout << "\n  Path node IDs (for visualize.py):\n  ";
+    for (int nid : dj.path) std::cout << nid << " ";
+    std::cout << "\n\n  Run: python data/visualize.py";
+    for (int nid : dj.path) std::cout << " " << nid;
+    std::cout << "\n";
 }
 
 // ─── Multi-stop mode ───────────────────────────────────────────────────────
