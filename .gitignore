@@ -1,0 +1,18 @@
+# Build artefacts
+router
+tests/test_runner
+build/
+*.o
+*.d
+
+# Generated data (large CSVs)
+data/nodes.csv
+data/edges.csv
+
+# Map output
+route_map.html
+
+# Python
+__pycache__/
+*.pyc
+.venv/
