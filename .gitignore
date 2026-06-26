@@ -5,7 +5,13 @@ build/
 *.o
 *.d
 
-# Map output (generated on demand — too large/ephemeral for git)
+# macOS
+.DS_Store
+
+# OSMnx download cache
+cache/
+
+# Map output (generated on demand)
 route_map.html
 
 # Python
