@@ -5,11 +5,7 @@ build/
 *.o
 *.d
 
-# Generated data (large CSVs)
-data/nodes.csv
-data/edges.csv
-
-# Map output
+# Map output (generated on demand — too large/ephemeral for git)
 route_map.html
 
 # Python
